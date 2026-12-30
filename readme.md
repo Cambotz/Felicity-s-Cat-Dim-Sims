@@ -4,6 +4,7 @@ A fun Minecraft Bedrock Edition add-on born from my daughter Felicity's idea: **
 
 No experimental toggles required. Works on Minecraft Bedrock **1.20.50+** (tested on current releases).
 
+https://github.com/Cambotz/Felicity-s-Cat-Dim-Sims/blob/main/Cats%20Drop%20Dim%20Sims%20Mod%20Showcase.png
 ---
 
 ## Features
